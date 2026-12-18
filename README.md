@@ -57,7 +57,7 @@ Everything here is either system agnostic or D&D 5E unless otherwise specified.
 - [D&D Wiki](https://www.dandwiki.com/wiki/Main_Page) - Home of user-generated homebrew pages for various editions.
 
 ## Web Tools
-
+- [Realmforge](https://realmforge.cto.site/create) - Free 5.5e (2024 rules) one-shot generator: choose party level, party size and theme to get a three-encounter adventure with read-aloud text, stat blocks, a battle map and a VTT export, all reproducible from a link.
 ### Adventures
 
 *Sites with pre-made adventures*
